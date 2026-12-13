@@ -1,0 +1,8 @@
+[
+  {"name": "Хлеб", "price": 50, "category": "еда"},
+  {"name": "Молоко", "price": 80, "category": "еда"},
+  {"name": "Наушники", "price": 2500, "category": "электроника"},
+  {"name": "Книга", "price": 600, "category": "книги"},
+  {"name": "Шоколад", "price": 120, "category": "еда"},
+  {"name": "Футболка", "price": 900, "category": "одежда"}
+]
